@@ -1,15 +1,18 @@
-Scentora Aura
+# Scentora Aura
 
-Scentora Aura is a fragrance brand offering a wide range of scents for every age, style, and space. Our collection includes perfumes for kids, men, women, and unisex customers, as well as premium fragrances for cars and homes. Our goal is to help everyone discover their signature scent while bringing freshness, elegance, and a touch of luxury to everyday life.
+## Purpose
+Scentora Aura is an online fragrance shop for women, men, kids, unisex and home scents. It helps customers browse perfumes, filter them and contact the business to order.
 
-Website Pages / Sections
+## Features
+- Homepage with hero banner, category cards and best sellers
+- Collection pages with filters for scent, size and price
+- Product pages with notes, sizes and quantity
+- Search box that finds perfumes
+- Contact form with validation and a success message
+- Responsive layout for phones and laptops
 
-* Home
-* For Her
-* For Him
-* Kids
-* Unisex
-* Home Fragrances
-* Car Fragrances
-* About Us
-* Contact
+## Technologies
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
