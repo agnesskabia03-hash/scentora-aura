@@ -1,0 +1,59 @@
+/* Collection + product pages (add after style.css) */
+body { --acc: #4a3b52; }
+.btn { background-color: var(--acc); }
+.hero2 { position: relative; display: flex; align-items: center; min-height: 460px; padding: 3rem 0; background-size: cover; }
+.hero2::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,250,245,.92), rgba(255,250,245,.6) 45%, rgba(255,250,245,0) 75%); }
+.hero2 .wrap { position: relative; }
+.hero2 .hero-text { max-width: 480px; }
+.hero2 h1, .titleblock h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: .8rem; }
+.hero2 p:not(.eyebrow) { margin-bottom: 1.2rem; }
+.banner { width: 100%; }
+.titleblock { padding-top: 2rem; }
+.shop { display: grid; grid-template-columns: 250px 1fr; gap: 2rem; padding: 2rem 0; }
+.filters { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem; align-self: start; }
+.filters h4 { margin: 1rem 0 .4rem; font-family: var(--sans); font-size: .9rem; }
+.filters label { display: flex; gap: .5rem; align-items: center; font-size: .85rem; margin: .25rem 0; cursor: pointer; }
+.filters input { width: auto; }
+.filters .btn { width: 100%; margin-top: 1rem; padding: .7rem; }
+.f-top { display: flex; justify-content: space-between; align-items: center; }
+.link { background: none; border: 0; color: var(--acc); cursor: pointer; font: inherit; text-decoration: underline; }
+.bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.bar select { width: auto; padding: .4rem; }
+.product { position: relative; }
+.thumb { display: grid; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.heart { position: absolute; top: .6rem; right: .6rem; width: 34px; height: 34px; border-radius: 50%; border: 0; background: #fff; color: #cfc6cc; cursor: pointer; font-size: 1.1rem; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+.heart.on { color: #d63384; }
+.info .btn { width: 100%; margin-top: .6rem; padding: .6rem; }
+.info h3 a:hover { color: var(--acc); }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--text); color: #fff; padding: .7rem 1.2rem; border-radius: 999px; z-index: 50; }
+.icons sup { font-size: .6rem; color: var(--gold); }
+.crumbs { font-size: .8rem; opacity: .75; padding-top: 1.2rem; }
+.pdp { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; padding: 1.5rem 0; }
+.pdp-img { position: relative; border-radius: 12px; overflow: hidden; background: #fff; border: 1px solid var(--line); }
+.chip { display: inline-block; background: var(--blush); color: var(--acc); font-size: .7rem; font-weight: 700; padding: .2rem .7rem; border-radius: 999px; }
+.pdp h1 { font-size: 2.8rem; margin: .6rem 0; }
+.pdp .price { font-size: 1.6rem; margin: .3rem 0 .8rem; }
+.notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 1rem 0; }
+.notes div { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .7rem; font-size: .8rem; }
+.sizes { display: flex; gap: .6rem; flex-wrap: wrap; margin: .5rem 0 1rem; }
+.sizes button { border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: .6rem 1rem; cursor: pointer; font: inherit; }
+.sizes button.on { border-color: var(--acc); color: var(--acc); font-weight: 700; }
+.buy { display: flex; gap: .8rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+.qty { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.qty button { border: 0; background: none; width: 36px; height: 40px; cursor: pointer; font-size: 1.1rem; }
+.qty span { min-width: 30px; text-align: center; }
+.btn.alt { background: #fff; color: var(--text); border: 1px solid var(--line); }
+.tabs { display: flex; gap: 1.5rem; border-bottom: 1px solid var(--line); margin-top: 2rem; overflow-x: auto; }
+.tabs button { background: none; border: 0; padding: .8rem 0; cursor: pointer; font: inherit; border-bottom: 2px solid transparent; white-space: nowrap; }
+.tabs button.on { border-color: var(--acc); color: var(--acc); font-weight: 700; }
+.tab-body { padding: 1.2rem 0; max-width: 70ch; }
+.more { padding: 2rem 0; }
+.more h2 { margin-bottom: 1rem; }
+@media (max-width: 800px) {
+  .shop, .pdp { grid-template-columns: 1fr; }
+  .filters { order: 2; }
+  .hero2 { min-height: 380px; }
+  .hero2::before { background: rgba(255,250,245,.75); }
+  .pdp h1 { font-size: 2.2rem; }
+}

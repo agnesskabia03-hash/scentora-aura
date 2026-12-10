@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Scentora Aura</title>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>✦ Free shipping on orders over $100</span>
+    <span class="hide-sm">Luxury fragrances for every moment</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <form class="search" role="search" id="search-form">
+      <input type="search" placeholder="Search" aria-label="Search">
+    </form>
+    <a class="logo" href="index.html">
+      <span class="logo-star">✦</span>
+      <span class="logo-name">SCENTORA AURA</span>
+      <small>MORE THAN A FRAGRANCE</small>
+    </a>
+    <div class="icons"><a href="#" aria-label="Account">👤</a><a href="#" aria-label="Wishlist">♡</a><a href="#" aria-label="Cart">🛍</a></div>
+  </div>
+  <nav class="main-nav" aria-label="Main">
+    <a href="collection.html?c=her">For Her</a>
+    <a href="collection.html?c=him">For Him</a>
+    <a href="collection.html?c=kids">Kids</a>
+    <a href="collection.html?c=unisex">Unisex</a>
+    <a href="collection.html?c=home">Home</a>
+    <a href="#gifts">Gift</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO: the image is the background (see style.css), the text sits on top -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Scentora Aura</p>
+        <h1>Find Your Signature Scent</h1>
+        <p>Exquisite fragrances for every side of you. Her, Him, Kids, Unisex and beyond.</p>
+        <a class="btn" href="#for-her">Explore Collections →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY CARDS (Grid) -->
+  <div class="wrap">
+    <section class="categories" aria-label="Shop by category">
+      <a class="cat cat-her" id="for-her" href="collection.html?c=her" style="--g:linear-gradient(160deg,#f6b6cc,#e88aae)">
+        <h2>For Her</h2><p>Soft. Bold. Unforgettable.</p><span class="arrow">→</span>
+      </a>
+      <a class="cat cat-him" id="for-him" href="collection.html?c=him" style="--g:linear-gradient(160deg,#27407a,#0d1b3d)">
+        <h2>For Him</h2><p>Strong. Confident. Timeless.</p><span class="arrow">→</span>
+      </a>
+      <a class="cat cat-kids" id="kids" href="collection.html?c=kids" style="--g:linear-gradient(160deg,#a9bde6,#7f93c9)">
+        <h2>Kids</h2><p>Playful. Fresh. Magical.</p><span class="arrow">→</span>
+      </a>
+      <a class="cat cat-unisex" id="unisex" href="collection.html?c=unisex" style="--g:linear-gradient(160deg,#6f9a6a,#3d6141)">
+        <h2>Unisex</h2><p>Unique. Inclusive. You.</p><span class="arrow">→</span>
+      </a>
+      <a class="cat cat-home" id="home-fragrances" href="collection.html?c=home" style="--g:linear-gradient(160deg,#c98a4e,#7a4520)">
+        <h2>Home</h2><p>Turn your space into a feeling.</p><span class="arrow">→</span>
+      </a>
+      <a class="cat cat-gift" id="gifts" href="#products" style="--g:linear-gradient(160deg,#b57a9a,#6b3a5c)">
+        <h2>Gift</h2><p>Curated sets for everyone.</p><span class="arrow">→</span>
+      </a>
+    </section>
+  </div>
+
+  <!-- FEATURE STRIP (Flexbox) -->
+  <section class="features">
+    <div class="wrap">
+      <div class="feature"><span class="ico">🚚</span><div><strong>Free Shipping</strong><small>On orders over $100</small></div></div>
+      <div class="feature"><span class="ico">🛡</span><div><strong>Secure Payments</strong><small>Shop with confidence</small></div></div>
+      <div class="feature"><span class="ico">🎁</span><div><strong>Exclusive Offers</strong><small>Join our Aura Club</small></div></div>
+      <div class="feature"><span class="ico">🎧</span><div><strong>Customer Support</strong><small>We're here to help</small></div></div>
+    </div>
+  </section>
+
+  <!-- BEST SELLERS (Grid) -->
+  <div class="wrap">
+    <section class="best" id="products">
+      <p class="eyebrow">Our Best Sellers</p>
+      <h2>Loved by Many</h2>
+      <p class="sub">Discover the fragrances everyone's talking about.</p>
+
+      <div class="product-grid">
+        <article class="product">
+          <a class="thumb" href="product.html?id=rose-majeste"><span class="badge gold">BESTSELLER</span><img src="rose-majeste.jpeg" alt="Rosé Majesté"></a>
+          <div class="info"><h3><a href="product.html?id=rose-majeste">Rosé Majesté</a></h3><p class="meta">For Her · Eau de Parfum</p><p class="price">$89.00</p><p class="stars">★★★★★ <span>(124)</span></p></div>
+        </article>
+        <article class="product">
+          <a class="thumb" href="product.html?id=ambre-sultan"><span class="badge gold">BESTSELLER</span><img src="ambre-sultan.jpeg" alt="Ambre Sultan"></a>
+          <div class="info"><h3><a href="product.html?id=ambre-sultan">Ambre Sultan</a></h3><p class="meta">For Him · Eau de Parfum</p><p class="price">$95.00</p><p class="stars">★★★★★ <span>(98)</span></p></div>
+        </article>
+        <article class="product">
+          <a class="thumb" href="product.html?id=dino-roar"><span class="badge gold">BESTSELLER</span><img src="images/dino-roar.jpeg" alt="Dino Roar Set"></a>
+          <div class="info"><h3><a href="product.html?id=dino-roar">Dino Roar Set</a></h3><p class="meta">Kids · 3-Piece Set</p><p class="price">$69.00</p><p class="stars">★★★★★ <span>(76)</span></p></div>
+        </article>
+        <article class="product">
+          <a class="thumb" href="product.html?id=ambre-mystique"><span class="badge gold">BESTSELLER</span><img src="ambre-mystique.jpeg" alt="Ambre Mystique"></a>
+          <div class="info"><h3><a href="product.html?id=ambre-mystique">Ambre Mystique</a></h3><p class="meta">Unisex · Eau de Parfum</p><p class="price">$92.00</p><p class="stars">★★★★★ <span>(112)</span></p></div>
+        </article>
+        <article class="product">
+          <a class="thumb" href="product.html?id=oud-nocturne"><span class="badge">NEW</span><img src="oud-nocturne.jpeg" alt="Oud Nocturne"></a>
+          <div class="info"><h3><a href="product.html?id=oud-nocturne">Oud Nocturne</a></h3><p class="meta">Home · Diffuser and Candle</p><p class="price">$65.00</p><p class="stars">★★★★★ <span>(54)</span></p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="about">
+      <h2>About Us</h2>
+      <p>Scentora Aura brings freshness, elegance, and a touch of luxury to everyday life.</p>
+    </section>
+
+    <section class="panel" id="contact">
+      <h2>Contact</h2>
+      <p>Email: hello@scentoraaura.com</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="interest">I'm interested in</label>
+          <select id="interest" name="interest">
+            <option>For Her</option>
+            <option>For Him</option>
+            <option>Kids</option>
+            <option>Unisex</option>
+            <option>Home Fragrances</option>
+            <option>Gifts</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <p id="form-message" role="status" aria-live="polite"></p>
+        </p>
+        <button type="submit" class="btn">Send enquiry</button>
+      </form>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Scentora Aura. All rights reserved.</p>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+/* ===== Your palette ===== */
+:root {
+  --blush: #f8d7e0;
+  --lavender: #e6dcf5;
+  --cream: #fffaf5;
+  --text: #2b2340;
+  --gold: #b0692f;
+  --line: #eadfdc;
+  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+}
+
+/* ===== Reset & base ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--sans);
+  line-height: 1.6;
+  background-color: var(--cream);
+  color: var(--text);
+}
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+
+.wrap { width: min(1200px, 100% - 2rem); margin-inline: auto; }
+
+/* ===== Top bar (Flexbox) ===== */
+.topbar { background: var(--blush); font-size: 0.8rem; padding: 0.5rem 0; }
+.topbar .wrap { display: flex; justify-content: space-between; gap: 1rem; }
+
+/* ===== Header: search | logo | icons (Grid), nav below (Flexbox) ===== */
+.site-header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+
+.header-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; padding: 0.9rem 0 0.3rem; }
+.search input { width: min(220px, 100%); padding: 0.5rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--cream); font: inherit; font-size: 0.85rem; }
+
+.logo { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.logo-star { color: var(--gold); line-height: 1; }
+.logo-name { font-family: var(--serif); font-size: 2rem; letter-spacing: 0.08em; line-height: 1; }
+.logo small { font-size: 0.6rem; letter-spacing: 0.25em; color: var(--gold); }
+
+.icons { display: flex; justify-content: flex-end; gap: 1.1rem; font-size: 1.2rem; }
+
+.main-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem 2rem; padding: 0.6rem 1rem 0.9rem; font-size: 0.9rem; font-weight: 500; }
+.main-nav a { padding-bottom: 0.25rem; border-bottom: 2px solid transparent; }
+.main-nav a:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.7rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--text);
+  color: var(--cream);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+.btn:hover { background-color: var(--gold); }
+
+/* ===== Hero: image is the background, text sits on top (Flexbox) ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 460px;
+  padding: 3rem 0;
+  background:
+    linear-gradient(90deg, rgba(255,250,245,0.9) 0%, rgba(255,250,245,0.55) 45%, rgba(255,250,245,0) 70%),
+    url("pastel.jpeg") center right / cover no-repeat;
+}
+.hero .wrap { display: flex; }
+.hero-text { max-width: 480px; }
+
+.eyebrow { font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); margin-bottom: 1rem; }
+.hero-text p:not(.eyebrow) { margin-bottom: 1.6rem; max-width: 38ch; }
+
+/* ===== Category cards (Grid) ===== */
+.categories { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; padding: 2rem 0; }
+
+.cat {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 300px;
+  padding: 1.2rem;
+  border-radius: 12px;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), var(--g);
+  scroll-margin-top: 150px;
+  transition: transform 0.2s;
+}
+
+/* Card photos: put your pictures in a folder called "images" next to index.html.
+   Each rule = dark fade (so the text is readable) + your photo + the colour as a backup. */
+.cat-her    { background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), url("pink.jpeg")    center / cover no-repeat, var(--g); }
+.cat-him    { background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), url("blue.jpeg")    center / cover no-repeat, var(--g); }
+.cat-kids   { background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), url("kids.jpeg")       center / cover no-repeat, var(--g); }
+.cat-unisex { background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), url("unisex.jpeg")     center / cover no-repeat, var(--g); }
+.cat-home   { background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), url("home.jpeg")       center / cover no-repeat, var(--g); }
+.cat-gift   { background: linear-gradient(to top, rgba(0,0,0,0.5), transparent 60%), url("gift.jpeg")       center / cover no-repeat, var(--g); }
+.cat:hover { transform: translateY(-4px); }
+.cat h2 { font-size: 1.7rem; }
+.cat p { font-size: 0.8rem; opacity: 0.9; }
+.cat .arrow { margin-top: 0.6rem; width: 30px; height: 30px; border: 1px solid #fff; border-radius: 50%; display: grid; place-items: center; font-size: 0.8rem; }
+
+/* ===== Feature strip (Flexbox) ===== */
+.features { background: var(--blush); }
+.features .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem; padding: 1.6rem 0; }
+.feature { display: flex; align-items: center; gap: 0.8rem; flex: 1 1 200px; }
+.feature .ico { font-size: 1.7rem; }
+.feature strong { display: block; font-size: 0.9rem; }
+.feature small { opacity: 0.7; }
+
+/* ===== Best sellers (Grid) ===== */
+.best { padding: 3rem 0 1rem; scroll-margin-top: 150px; }
+.best h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+.best .sub { opacity: 0.7; margin-bottom: 1.5rem; }
+
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1.1rem; }
+.product { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.thumb { position: relative; aspect-ratio: 1 / 1; display: grid; place-items: center; background: linear-gradient(160deg, #fff, var(--bg)); }
+
+/* CSS-drawn bottle: replace the <span class="bottle"> with an <img> when you have product photos */
+.bottle { position: relative; width: 28%; height: 42%; margin-top: 12%; border-radius: 6px; background: linear-gradient(135deg, rgba(255,255,255,0.7), var(--c)); box-shadow: 0 8px 16px rgba(0,0,0,0.15); }
+.bottle::before { content: ''; position: absolute; top: -22%; left: 50%; transform: translateX(-50%); width: 40%; height: 22%; border-radius: 3px 3px 0 0; background: linear-gradient(#e0b562, #b58a35); }
+
+.badge { position: absolute; top: 0.6rem; left: 0.6rem; background: #d63384; color: #fff; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.06em; padding: 0.2rem 0.55rem; border-radius: 999px; }
+.badge.gold { background: var(--gold); }
+
+.info { padding: 0.9rem; display: flex; flex-direction: column; gap: 0.2rem; }
+.info h3 { font-family: var(--sans); font-size: 0.95rem; font-weight: 700; }
+.meta { font-size: 0.75rem; opacity: 0.65; }
+.price { font-weight: 700; }
+.stars { color: #e08a1e; font-size: 0.8rem; }
+.stars span { color: var(--text); opacity: 0.6; }
+
+/* ===== About + Contact ===== */
+.panel { padding: 2rem; margin: 2rem 0; border-radius: 12px; background-color: var(--lavender); scroll-margin-top: 150px; }
+.panel h2 { font-size: 2rem; margin-bottom: 0.8rem; }
+
+form { max-width: 520px; margin-top: 1rem; }
+form p { margin-bottom: 1rem; }
+label { display: block; margin-bottom: 0.3rem; }
+input, select, textarea { width: 100%; padding: 0.7rem; border: 1px solid #c9bde6; border-radius: 8px; font: inherit; background: #fff; }
+
+/* ===== Footer ===== */
+footer { background-color: var(--blush); text-align: center; padding: 15px; margin-top: 2rem; }
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+  .hero { min-height: 400px; }
+}
+
+/* ===== Phone ===== */
+@media (max-width: 600px) {
+  .topbar .wrap { justify-content: center; }
+  .hide-sm { display: none; }
+
+  .site-header { position: static; }
+  .header-row { grid-template-columns: 1fr; justify-items: center; gap: 0.6rem; }
+  .logo { order: 1; }
+  .search { order: 2; width: 100%; }
+  .search input { width: 100%; }
+  .icons { order: 3; justify-content: center; }
+  .logo-name { font-size: 1.5rem; }
+  .main-nav { gap: 0.3rem 1rem; font-size: 0.85rem; }
+
+  .hero {
+    min-height: 380px;
+    text-align: center;
+    background:
+      linear-gradient(rgba(255,250,245,0.75), rgba(255,250,245,0.75)),
+      url("pastel.jpeg") center / cover no-repeat;
+  }
+  .hero .wrap { justify-content: center; }
+  .hero-text p:not(.eyebrow) { margin-inline: auto; }
+
+  .categories { grid-template-columns: repeat(2, 1fr); }
+  .cat { min-height: 220px; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .features .wrap { flex-direction: column; }
+  .panel { padding: 1.3rem; }
+}
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
